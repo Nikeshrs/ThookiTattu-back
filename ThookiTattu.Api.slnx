@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ThookiTattu.Application/ThookiTattu.Application.csproj" />
+  <Project Path="ThookiTattu.Domain/ThookiTattu.Domain.csproj" />
+  <Project Path="ThookiTattu.infrastructure/ThookiTattu.infrastructure.csproj" />
+  <Project Path="ThookiTattu/ThookiTattu.csproj" />
+</Solution>
